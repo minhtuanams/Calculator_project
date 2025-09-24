@@ -1,0 +1,129 @@
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.monitor {
+    display: flex;
+    flex-direction: column;
+    height: 37px;
+    width: 229px;
+    border-radius: 10px;
+    border: 0.3px solid grey;
+    justify-content: space-between;
+    text-align: right;
+}
+
+.previous{
+    font-size: 7px;
+    font-family: Arial;
+    margin-top: 6px;
+    margin-right: 6px;
+    color: #5e5e5e;
+}
+
+.current{
+    margin-bottom: 6px;
+    margin-right: 6px;
+    font-size: 16px;
+    font-family: Arial;
+}
+
+.nums {
+    display: flex;
+    flex-direction: column;
+    height: 45px;
+    width: 240px;
+    padding: 6px 0px;
+}
+
+
+
+.row {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2px;
+}
+
+.number {
+    margin-left: 1px;
+    margin-right: 1px;
+    text-align: center;
+    width: 56px;
+    height: 25px;
+    border-radius: 16px;
+    border: 0px solid black;
+    font-size: 10px;
+}
+
+
+.number:hover {
+    background-color: #d8d7dc;
+}
+
+
+.operator {
+    text-align: center;
+    width: 56px;
+    height: 25px;
+    border-radius: 16px;
+    border: 0px solid black;
+    font-size: 10px;
+    background-color: #e5edff;
+    margin-left: 1px;
+    margin-right: 1px;
+}
+
+.operator:hover {
+    background: var(--BRLwE);
+}
+.equal{
+    text-align: center;
+    width: 56px;
+    height: 25px;
+    border-radius: 16px;
+    border: 0px solid black;
+    font-size: 10px;
+    background-color: #0b57d0;
+    color: white;
+    margin-right: 2px;
+}
+
+.equal:hover {
+    background: #4285f4;
+    border-color: #4285f4;
+}
+
+.dot {
+    margin-right: 2px;
+    text-align: center;
+    width: 56px;
+    height: 25px;
+    border-radius: 16px;
+    border: 0px solid black;
+    font-size: 10px;
+}
+.dot:hover {
+    background-color: #d8d7dc;
+}
+
+.ac {
+    display: flex;
+    background-color: rgb(255, 166, 0);
+    font-family: Arial;
+    color: white;
+    height: 25px;
+    width: 56px;
+    border-radius: 16px;
+    justify-content: center;
+    align-items: center;
+    font-size: 9px;
+    border: 0px solid black;
+    margin-left: 1px;
+    margin-right: 1px;
+
+}
+
+ .ac:hover {
+    box-shadow: 0 0 10px rgba(255, 217, 102, 0.7); /* đổ bóng sáng */
+} 
